@@ -1,0 +1,64 @@
+:root {
+  color-scheme: light dark;
+
+  --color-text-primary: light-dark(#111827, #f3f4f6);
+  --color-text-secondary: light-dark(#6b7280, #9ca3af);
+  --color-text-inverse: light-dark(#f3f4f6, #111827);
+  --color-text-info: light-dark(#1d4ed8, #60a5fa);
+  --color-background-primary: light-dark(#f9fafb, #111827);
+  --color-background-secondary: light-dark(#ffffff, #1f2937);
+  --color-background-tertiary: light-dark(#f3f4f6, #374151);
+  --color-background-info: light-dark(#eff6ff, #1e3a5f);
+  --color-border: light-dark(#e5e7eb, #374151);
+  --color-ring-primary: light-dark(#3b82f6, #60a5fa);
+  --color-accent: #2563eb;
+  --color-text-on-accent: #ffffff;
+  --color-danger: light-dark(#dc2626, #f87171);
+  --color-warning: light-dark(#d97706, #fbbf24);
+  --color-success: light-dark(#16a34a, #4ade80);
+
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+  --border-width-regular: 1px;
+
+  --font-sans: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-text-md-size: 0.9rem;
+  --font-text-md-line-height: 1.5;
+  --font-text-sm-size: 0.8rem;
+  --font-heading-xl-size: 1.25rem;
+  --font-heading-lg-size: 1.05rem;
+  --font-heading-md-size: 0.9rem;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 14px;
+  --spacing-lg: 20px;
+  --spacing-xl: 28px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  font-size: var(--font-text-md-size);
+  line-height: var(--font-text-md-line-height);
+  color: var(--color-text-primary);
+  background: var(--color-background-primary);
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
